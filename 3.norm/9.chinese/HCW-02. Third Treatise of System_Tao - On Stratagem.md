@@ -1,15 +1,11 @@
-# A33. Third Treatise of System_Tao: On Stratagem
+# HCW-02. Third Treatise of System_Tao: On Stratagem
 
 Working Paper V1.7
 
-**Series Affiliation**: *System_Tao* Series of the Five Ways & One Method Framework — Specialized Deduction on Organisational Artificial Systems
-**Foundational Premise**: A31. First Treatise of System_Tao — The Twelve Laws of the Three Ways (Universal Axioms for all artificial systems)
-Positioning Note: A32 addresses autonomous artificial systems for AI; this treatise targets organisational artificial systems. Both stem from A31 as parallel branches with no subordination between them.
-**Cross-reference Note**: Record No.33 is an independent case sample within the same discourse system. The two texts are self-contained and may be read separately.
-
 **Abstract**
-Interpretations of stratagem (Mou, systemic optimizer) have long remained at the empirical level of anecdotes, success and failure, and tactical ingenuity, lacking a functional definition from a systemic perspective. This paper takes human collectives as its concrete carrier and abstracts collectives into a class of artificial systems: **stratagem (Mou, systemic optimizer) is the optimizer for organisational artificial systems**.
-Stratagem falls under the category of technique. It delivers multiplicative performance gains, does not generate base output, and does not reconstruct the system ontology. This paper establishes a four-tier framework: Dao as the root, Ju (structure/order) as the Construct framework, stratagem as the instrument, and Xing (the substantive ground of realization) as the substance. A core corollary is derived: the higher the precision of an optimizer, the narrower its operating envelope and the lower its fault tolerance. Three widespread cognitive fallacies are unpacked, the underlying logic behind large organisations retaining strategists is explained, and master stratagem is defined as the highest subclass of stratagem. Grounded exclusively in the Twelve Laws of the Three Ways from A31, this deduction runs parallel to A32 (Axioms for AI Autonomy) under A31, furnishing a unified analytical framework for organisational strategy and game design.
+nterpretations of stratagem (Mou, systemic optimizer) have long remained confined to empirical accounts of anecdotes, outcomes, and tactical ingenuity, lacking a functional definition from a systemic perspective. This paper takes human collectives as its concrete carrier and abstracts such collectives into a category of artificial systems: **stratagem (Mou, systemic optimizer) serves as the optimizer for organisational artificial systems**.
+
+Stratagem belongs to the category of technique. It yields multiplicative performance gains, generates no base productive capacity, and does not reconstruct the ontology of the system. This paper establishes a four-tier framework: Dao as the root, Ju (structural order) as the construct framework, stratagem as the instrument, and Xing (the substantive ground of realization) as the substance. A core corollary is derived: the higher the precision of an optimizer, the narrower its applicable operating envelope and the lower its fault tolerance. Three prevalent cognitive fallacies are unpacked, the underlying logic for large organisations retaining strategists is explained, and master stratagem is defined as the highest subclass of stratagem.
 
 **Keywords**: artificial systems; organisation; stratagem (Mou); optimizer; Ju (structural order); Xing (substantive ground of realization); master stratagem; Flux; Construct; Temporality
 
@@ -107,17 +103,15 @@ Large organisations employ many strategists who seem unoccupied. In essence, the
 
 ## V. Final Axiom Summary
 
-**Dao as the root, Ju as the Construct framework, stratagem as the optimizer, Xing as the substantive ground of realization**
+**Dao as the root, Ju as the Construct framework, stratagem as the instrument, Xing as the substantive ground of realization**
 
 1. Dao as the root: the underlying foundation of all things, constituted by Flux, Construct, and Temporality;
 2. Ju as the Construct framework: the man-made Construct structure;
-3. Stratagem as the optimizer: stratagem (Mou, systemic optimizer) is the optimizer for organisational artificial systems and falls under technique. Higher precision means narrower applicable boundaries;
+3. Stratagem as the instrument: stratagem (Mou, systemic optimizer) is the optimizer for organisational artificial systems and falls under technique. Higher precision means narrower applicable boundaries;
 4. Xing as the substantive ground of realization: the carrier of all realisation. The efficiency ceiling of Xing is set by Ju, multiplicative gains are injected by stratagem, and fundamental direction is bounded by Dao;
 5. The essence of Ju lies in its pivotal fulcrums; the essence of stratagem lies in the multitude of specialized agents;
 6. The larger the organisation, the greater the multiplicative value of stratagem;
 7. Master stratagem is the high-precision, single-point ultimate form of stratagem.
-
-**Addendum**: After Confucian thought gained dominant influence, cognition underwent a shift and dimensional collapse. Later generations progressively narrowed and misinterpreted stratagem, confining it almost exclusively to organisational human affairs. In its original nature, stratagem as an optimizer is not limited to organisations; it also applies to artefacts. When Lu Ban crafted implements, conceiving form, adjusting structure, and selecting materials through iterative design, this process of scheme iteration is itself stratagem. Organisations are merely its most widely recognised application scenario, not its full domain.
 
 ## Conclusion
 
